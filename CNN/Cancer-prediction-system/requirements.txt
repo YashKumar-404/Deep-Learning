@@ -1,7 +1,0 @@
-torch
-torchvision
-pandas
-scikit-learn
-pillow
-tqdm
-numpy
